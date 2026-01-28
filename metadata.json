@@ -1,0 +1,7 @@
+{
+  "name": "Copy of نظام إدارة التشريعات (LegislatePro)",
+  "description": "منصة احترافية لإدارة وتحليل القوانين والتشريعات باستخدام الذكاء الاصطناعي",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
